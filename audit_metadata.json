@@ -1,0 +1,92 @@
+{
+  "source_repo": "cookiecutter-flask/cookiecutter-flask",
+  "source_url": "https://github.com/cookiecutter-flask/cookiecutter-flask",
+  "audit_date": "2026-12-12T09:12:25.665134",
+  "scanner_version": "1.3.0",
+  "findings_count": 10,
+  "severity_breakdown": {
+    "HIGH": 10
+  },
+  "findings": [
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "{{cookiecutter.app_name}}/tests/test_forms.py",
+      "line": 16
+    },
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "{{cookiecutter.app_name}}/tests/test_forms.py",
+      "line": 26
+    },
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "{{cookiecutter.app_name}}/tests/test_forms.py",
+      "line": 37
+    },
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "{{cookiecutter.app_name}}/tests/test_forms.py",
+      "line": 49
+    },
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "{{cookiecutter.app_name}}/tests/test_forms.py",
+      "line": 55
+    },
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "{{cookiecutter.app_name}}/tests/test_forms.py",
+      "line": 63
+    },
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "{{cookiecutter.app_name}}/tests/test_forms.py",
+      "line": 72
+    },
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "{{cookiecutter.app_name}}/tests/test_models.py",
+      "line": 39
+    },
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "{{cookiecutter.app_name}}/tests/test_models.py",
+      "line": 50
+    },
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "{{cookiecutter.app_name}}/tests/conftest.py",
+      "line": 51
+    }
+  ]
+}
